@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20→%20build%20→%20break%20→%20repeat&descAlignY=60&descSize=16" width="100%"/>
 
 <a href="https://github.com/ananya-web26">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Turning+ideas+into+working+products;Currently+building+Thread+in+TypeScript;Understand+how+things+work." alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Turning+ideas+into+working+products;Understand+how+things+work." alt="typing"/>
 </a>
 
 </div>
