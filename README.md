@@ -36,7 +36,7 @@ $ cat status.txt
 Deployment    [███░░░░░░░░░░░░░░░░░]  15%   ← Vercel · Render · Atlas
 Docker        [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
 LLMs          [██░░░░░░░░░░░░░░░░░░]  10%   ← prompts, APIs, Ollama
-AI Agents     [░░░░░░░░░░░░░░░░░░░░]   0%   ← building my own agents
+AI Agents     [█░░░░░░░░░░░░░░░░░░░]   5%   ← learning how they work
 ```
 
 ---
@@ -64,27 +64,14 @@ const ananya = {
   security: ["Authentication", "Authorization"],
   ml: ["NumPy", "Pandas", "scikit-learn", "FastAPI"],
   languages: ["JavaScript", "Python", "C", "Java"],
+  learning: ["Deployment", "Docker", "LLMs", "AI Agents"],
   mindset: "Build things. Understand how they work.",
 };
 ```
 
 ---
 
-## `05` · bugs I've defeated 🐛
-
-<details>
-<summary><b>Open the bug museum</b></summary>
-
-- `api_key client option must be set`: learned how `.env` files and API keys work
-- Confused about the *client vs server* split: now I can draw the whole request → response flow
-- Pushed from the wrong folder (`not a git repository`): learned where `cd ..` takes you
-- `node_modules` showing 2K+ changes: learned `.gitignore` before it became a problem
-
-</details>
-
----
-
-## `06` · log
+## `05` · log
 
 ```bash
 $ git log --oneline
