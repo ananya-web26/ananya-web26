@@ -33,10 +33,10 @@ $ cat status.txt
 ## `02` · currently loading...
 
 ```text
-TypeScript   [██████░░░░░░░░░░░░░░]  30%   ← building Thread with it
-Deployment   [███░░░░░░░░░░░░░░░░░]  15%   ← Vercel · Render · Atlas
-Docker       [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
-Next.js      [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
+Deployment    [███░░░░░░░░░░░░░░░░░]  15%   ← Vercel · Render · Atlas
+Docker        [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
+LLMs          [██░░░░░░░░░░░░░░░░░░]  10%   ← prompts, APIs, Ollama
+AI Agents     [░░░░░░░░░░░░░░░░░░░░]   0%   ← building my own agents
 ```
 
 ---
