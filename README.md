@@ -83,18 +83,6 @@ A notes application built to understand how frontend interactions connect with b
 
 [View Repository](https://github.com/ananya-web26/mern-notes-app)
 
-### 🌐 Campus Unfiltered — In Progress
-
-A campus-focused community platform designed around student experiences, conversations, and college life.
-
-- Exploring a more engaging, community-driven interface.
-- Building the frontend with React and Tailwind CSS.
-- Developing the project step by step.
-
-**Tech:** React · Tailwind CSS · Full-stack development in progress
-
-[Explore My Repositories](https://github.com/ananya-web26?tab=repositories)
-
 ---
 
 ## `03` / What I'm Learning
