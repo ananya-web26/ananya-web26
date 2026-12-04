@@ -1,121 +1,106 @@
-# `ananya.j()` 👾
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20→%20build%20→%20break%20→%20repeat&descAlignY=60&descSize=16" width="100%"/>
+
+<a href="https://github.com/ananya-web26">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Turning+ideas+into+working+products;Currently+building+Thread+in+TypeScript;Understand+how+things+work." alt="typing"/>
+</a>
+
+</div>
 
 ```text
-┌──────────────────────────────────────────────┐
-│  STATUS: BUILDING IN PUBLIC                  │
-│  ROLE: FULL-STACK DEVELOPER IN PROGRESS      │
-│  MODE: LEARN → BUILD → BREAK → REPEAT        │
-└──────────────────────────────────────────────┘
+$ whoami
+> ananya · CSE student · builds with MERN, experiments with ML
+
+$ cat status.txt
+> BUILDING IN PUBLIC · shipping Thread · learning deployment
 ```
 
-Hey, I'm Ananya — a CSE student who likes turning ideas into working products.
+---
 
-I build with the **MERN stack**, experiment with new technologies, and explore the world of data and machine learning. Currently focused on writing better code, building projects that solve actual problems, and getting a little better every day.
+## `01` · stack
+
+<div align="center">
+
+![web](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb&perline=9)
+![ml](https://skillicons.dev/icons?i=python,c,java,pandas,numpy,fastapi&perline=9)
+![tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=9)
+
+</div>
+
+---
+
+## `02` · currently loading...
+
+```text
+TypeScript   [██████░░░░░░░░░░░░░░]  30%   ← building Thread with it
+Deployment   [███░░░░░░░░░░░░░░░░░]  15%   ← Vercel · Render · Atlas
+Docker       [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
+Next.js      [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
+```
+
+---
+
+## `03` · project: **[Thread](https://github.com/ananya-web26/thread)**
+
+> A personal knowledge garden to capture ideas, organize thoughts,
+> and connect the dots between everything you discover.
+
+| Layer | Tech |
+|---|---|
+| Frontend | React + TypeScript (Vite) |
+| Backend | Node + Express (REST API) |
+| Database | MongoDB + Mongoose |
+| Auth | Login, protected routes |
+| Deploy | Vercel + Render + Atlas *(coming)* |
+
+---
+
+## `04` · what I can do
 
 ```js
 const ananya = {
-  primaryFocus: "Full-Stack Development",
-  techStack: ["React", "Node.js", "Express", "MongoDB"],
+  web: ["React", "Node", "Express", "MongoDB", "REST", "CRUD"],
+  security: ["Authentication", "Authorization"],
+  ml: ["NumPy", "Pandas", "scikit-learn", "FastAPI"],
   languages: ["JavaScript", "Python", "C", "Java"],
-  exploring: ["TypeScript", "Machine Learning"],
-  mindset: "Build things. Understand how they work."
+  mindset: "Build things. Understand how they work.",
 };
 ```
 
 ---
 
-## `01` / Tech Stack
+## `05` · bugs I've defeated 🐛
 
-### Web Development
+<details>
+<summary><b>Open the bug museum</b></summary>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb&theme=dark&perline=8" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express and MongoDB" />
-</p>
+- `api_key client option must be set`: learned how `.env` files and API keys work
+- Confused about the *client vs server* split: now I can draw the whole request → response flow
+- Pushed from the wrong folder (`not a git repository`): learned where `cd ..` takes you
+- `node_modules` showing 2K+ changes: learned `.gitignore` before it became a problem
 
-### Data & Machine Learning
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-</p>
-
-### Programming & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,java,git,github,vscode&theme=dark&perline=5" alt="C, Java, Git, GitHub and VS Code" />
-</p>
-
-### Currently Exploring
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=typescript&theme=dark" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Machine_Learning-Learning-blueviolet?style=for-the-badge" alt="Machine Learning in progress" />
-</p>
+</details>
 
 ---
 
-## `02` / Featured Projects
+## `06` · log
 
-### 🎬 MERN Watchlist
-
-A movie watchlist app built to practice full-stack development and interactive UI features.
-
-- Add and remove movies from a personal watchlist.
-- Search and filter movies.
-- Mark favorites and manage ratings.
-- Practice React state management and CRUD operations.
-
-**Tech:** React · Node.js · Express · MongoDB
-
-[View Repository](https://github.com/ananya-web26/mern-watchlist)
-
-### 📝 MERN Notes App
-
-A notes application built to understand how frontend interactions connect with backend APIs and a database.
-
-- Create, read, update, and delete notes.
-- Search notes dynamically.
-- Toggle dark mode.
-- Practice API requests and state updates.
-
-**Tech:** React · Node.js · Express · MongoDB
-
-[View Repository](https://github.com/ananya-web26/mern-notes-app)
-
----
-
-## `03` / What I'm Learning
-
-- Strengthening React and full-stack development fundamentals.
-- Learning TypeScript before moving into larger React projects.
-- Exploring NumPy, Pandas, and the foundations of machine learning.
-- Practicing problem-solving and core computer science concepts.
-- Learning by building projects instead of just watching tutorials.
-
----
-
-## `04` / GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ananya-web26&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages" />
-</p>
-
----
-
-## `05` / Find Me Online
-
-<p align="left">
-  <a href="https://github.com/ananya-web26">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
-```text
-$ echo "Still learning. Still building. Still curious."
+```bash
+$ git log --oneline
+ ▸ build Thread · full-stack, React + TypeScript        # now
+ ▸ learn deployment                                     # in progress
+ ▸ serve an ML churn model with FastAPI
+ ▸ learn authentication + authorization
+ ▸ build CRUD apps with the MERN stack
+ ▸ learn NumPy, Pandas, ML basics
+ ▸ start: HTML, CSS, JavaScript
 ```
 
-*One commit at a time.* 🚀
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer" width="100%"/>
+
+`// build things. understand how they work.`
+
+</div>
