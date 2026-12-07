@@ -1,93 +1,157 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20→%20build%20→%20break%20→%20repeat&descAlignY=60&descSize=16" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0d1117,100:6e40c9\&height=170\&section=header\&text=ananya.j\(\)\&fontColor=ffffff\&fontSize=50\&fontAlignY=38\&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat\&descAlignY=60\&descSize=15)" width="100%"/>
 
-<a href="https://github.com/ananya-web26">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Turning+ideas+into+working+products;Understand+how+things+work." alt="typing"/>
-</a>
+\<a href="[https://github.com/ananya-web26](https://github.com/ananya-web26)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=560\&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work)" alt="Typing SVG"/> \</a>
 
-</div>
+\</div>
 
-```text
+```bash
 $ whoami
-> ananya · CSE student · builds with MERN, experiments with ML
+> ananya · CSE student · aspiring full-stack developer
 
-$ cat status.txt
-> BUILDING IN PUBLIC · shipping Thread · learning deployment
+$ cat focus.txt
+> Building web applications
+> Designing APIs and working with databases
+> Learning how real-world software systems work
 ```
 
 ---
 
-## `01` · stack
+## `01` · tech stack
 
-<div align="center">
+**Frontend**
 
-![web](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb&perline=9)
-![ml](https://skillicons.dev/icons?i=python,c,java,pandas,numpy,fastapi&perline=9)
-![tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=9)
+\<div align="center">
 
-</div>
 
----
 
-## `02` · currently loading...
+\</div>
 
-```text
-Deployment    [███░░░░░░░░░░░░░░░░░]  15%   ← Vercel · Render · Atlas
-Docker        [░░░░░░░░░░░░░░░░░░░░]   0%   ← queued
-LLMs          [██░░░░░░░░░░░░░░░░░░]  10%   ← prompts, APIs, Ollama
-AI Agents     [█░░░░░░░░░░░░░░░░░░░]   5%   ← learning how they work
-```
+**Backend & Database**
 
----
+\<div align="center">
 
-## `03` · project: **[Thread](https://github.com/ananya-web26/thread)**
 
-> A personal knowledge garden to capture ideas, organize thoughts,
-> and connect the dots between everything you discover.
 
-| Layer | Tech |
-|---|---|
-| Frontend | React + TypeScript (Vite) |
-| Backend | Node + Express (REST API) |
-| Database | MongoDB + Mongoose |
-| Auth | Login, protected routes |
-| Deploy | Vercel + Render + Atlas *(coming)* |
+\</div>
+
+**Programming languages**
+
+\<div align="center">
+
+
+
+\</div>
+
+**Developer tools**
+
+\<div align="center">
+
+
+
+\</div>
 
 ---
 
-## `04` · what I can do
+## `02` · what I work with
 
 ```js
 const ananya = {
-  web: ["React", "Node", "Express", "MongoDB", "REST", "CRUD"],
-  security: ["Authentication", "Authorization"],
-  ml: ["NumPy", "Pandas", "scikit-learn", "FastAPI"],
-  languages: ["JavaScript", "Python", "C", "Java"],
-  learning: ["Deployment", "Docker", "LLMs", "AI Agents"],
-  mindset: "Build things. Understand how they work.",
+  focus: "Full-Stack Development",
+
+  frontend: [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "REST APIs"
+  ],
+
+  database: [
+    "MongoDB",
+    "Mongoose"
+  ],
+
+  concepts: [
+    "Authentication & Authorization",
+    "CRUD Operations",
+    "API Design",
+    "Database Modeling"
+  ],
+
+  languages: [
+    "Java",
+    "Python",
+    "C"
+  ],
+
+  mindset: "Build it. Understand it. Make it better."
 };
 ```
 
 ---
 
-## `05` · log
+## `03` · featured project
+
+### [Thread 🧵](https://github.com/ananya-web26/thread)
+
+**A personal knowledge garden. Capture ideas, organize thoughts, and connect the dots between everything you discover.**
+
+My full-stack project built to explore how a complete web application works, from the user interface to backend APIs and database operations.
+
+| Layer          | Technology                |
+| -------------- | ------------------------- |
+| Frontend       | React + TypeScript + Vite |
+| Styling        | Tailwind CSS              |
+| Backend        | Node.js + Express.js      |
+| API            | REST                      |
+| Database       | MongoDB + Mongoose        |
+| Authentication | JWT + bcrypt              |
+| Deployment     | Deployment in progress    |
+
+---
+
+## `04` · currently exploring
+
+```text
+Deployment       [████░░░░░░░░░░░░░░░░]  Learning
+Docker           [░░░░░░░░░░░░░░░░░░░░]  Next up
+System Design    [░░░░░░░░░░░░░░░░░░░░]  Exploring
+Software Testing [░░░░░░░░░░░░░░░░░░░░]  Exploring
+```
+
+Beyond web development, I'm also exploring Python, data analysis and Machine Learning to understand different areas of software and computing.
+
+---
+
+## `05` · learning journey
 
 ```bash
 $ git log --oneline
- ▸ build Thread · full-stack, React + TypeScript        # now
- ▸ learn deployment                                     # in progress
- ▸ serve an ML churn model with FastAPI
- ▸ learn authentication + authorization
- ▸ build CRUD apps with the MERN stack
- ▸ learn NumPy, Pandas, ML basics
- ▸ start: HTML, CSS, JavaScript
+
+ ▸ build Thread · full-stack application
+ ▸ learn React + TypeScript
+ ▸ explore Node.js, Express & MongoDB
+ ▸ build REST APIs and CRUD applications
+ ▸ explore Python, NumPy & Pandas
+ ▸ build a customer churn prediction model
+ ▸ start with HTML, CSS & JavaScript
 ```
 
-<div align="center">
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer" width="100%"/>
+\<div align="center">
 
-`// build things. understand how they work.`
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6e40c9,100:0d1117\&height=90\&section=footer)" width="100%"/>
 
-</div>
+`// less tutorial-hopping. more building.`
+
+**Always learning. Always building.**
+
+\</div>
