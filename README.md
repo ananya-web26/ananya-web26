@@ -1,10 +1,12 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0d1117,100:6e40c9\&height=170\&section=header\&text=ananya.j\(\)\&fontColor=ffffff\&fontSize=50\&fontAlignY=38\&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat\&descAlignY=60\&descSize=15)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat&descAlignY=60&descSize=15" width="100%"/>
 
-\<a href="[https://github.com/ananya-web26](https://github.com/ananya-web26)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=560\&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work)" alt="Typing SVG"/> \</a>
+<a href="https://github.com/ananya-web26">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work" alt="Typing SVG"/>
+</a>
 
-\</div>
+</div>
 
 ```bash
 $ whoami
@@ -22,35 +24,35 @@ $ cat focus.txt
 
 **Frontend**
 
-\<div align="center">
+<div align="center">
 
+![frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=6)
 
-
-\</div>
+</div>
 
 **Backend & Database**
 
-\<div align="center">
+<div align="center">
 
+![backend](https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3)
 
-
-\</div>
+</div>
 
 **Programming languages**
 
-\<div align="center">
+<div align="center">
 
+![languages](https://skillicons.dev/icons?i=js,ts,python,c,java&perline=5)
 
-
-\</div>
+</div>
 
 **Developer tools**
 
-\<div align="center">
+<div align="center">
 
+![tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5)
 
-
-\</div>
+</div>
 
 ---
 
@@ -146,12 +148,12 @@ $ git log --oneline
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6e40c9,100:0d1117\&height=90\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer" width="100%"/>
 
 `// less tutorial-hopping. more building.`
 
 **Always learning. Always building.**
 
-\</div>
+</div>
