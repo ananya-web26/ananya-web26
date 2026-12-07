@@ -105,6 +105,8 @@ const ananya = {
 
 **A personal knowledge garden. Capture ideas, organize thoughts, and connect the dots between everything you discover.**
 
+🔗 **Live app: [thread-ten-vert.vercel.app](https://thread-ten-vert.vercel.app)** · [Source code](https://github.com/ananya-web26/thread)
+
 My full-stack project built to explore how a complete web application works, from the user interface to backend APIs and database operations.
 
 | Layer          | Technology                |
@@ -115,15 +117,15 @@ My full-stack project built to explore how a complete web application works, fro
 | API            | REST                      |
 | Database       | MongoDB + Mongoose        |
 | Authentication | JWT + bcrypt              |
-| Deployment     | Deployment in progress    |
+| Deployment     | Vercel + Render + MongoDB Atlas |
 
 ---
 
 ## `04` · currently exploring
 
 ```text
-Deployment       [████░░░░░░░░░░░░░░░░]  Learning
 Docker           [░░░░░░░░░░░░░░░░░░░░]  Next up
+CI/CD            [░░░░░░░░░░░░░░░░░░░░]  Next up
 System Design    [░░░░░░░░░░░░░░░░░░░░]  Exploring
 Software Testing [░░░░░░░░░░░░░░░░░░░░]  Exploring
 ```
@@ -137,6 +139,7 @@ Beyond web development, I'm also exploring Python, data analysis and Machine Lea
 ```bash
 $ git log --oneline
 
+ ▸ deploy Thread · Vercel + Render + Atlas
  ▸ build Thread · full-stack application
  ▸ learn React + TypeScript
  ▸ explore Node.js, Express & MongoDB
