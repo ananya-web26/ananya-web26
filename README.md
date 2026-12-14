@@ -1,4 +1,4 @@
-# Ananya J
+# Hi, I'm Ananya 👋
 
 Computer Science student. I build full-stack web applications and have recently started building applications on top of language models.
 
@@ -48,5 +48,4 @@ A document assistant that answers questions about PDFs and cites the passages it
 ---
 
 ## Contact
-
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:your-email@example.com)
+[LinkedIn](https://www.linkedin.com/in/ananya-j-0605ba386/) · [ananyamj18@gmail.com](mailto:ananyamj18@gmail.com)
