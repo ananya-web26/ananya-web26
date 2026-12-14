@@ -1,162 +1,52 @@
-<div align="center">
+# Ananya J
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=170&section=header&text=ananya.j()&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=learn%20%E2%86%92%20build%20%E2%86%92%20understand%20%E2%86%92%20repeat&descAlignY=60&descSize=15" width="100%"/>
+Computer Science student. I build full-stack web applications and have recently started building applications on top of language models.
 
-<a href="https://github.com/ananya-web26">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=560&lines=Full-stack+developer+in+progress;Building+applications+end+to+end;Turning+ideas+into+working+software;Curious+about+how+systems+work" alt="Typing SVG"/>
-</a>
-
-</div>
-
-```bash
-$ whoami
-> ananya · CSE student · aspiring full-stack developer
-
-$ cat focus.txt
-> Building web applications
-> Designing APIs and working with databases
-> Learning how real-world software systems work
-```
+Currently looking for software engineering internships.
 
 ---
 
-## `01` · tech stack
+## Projects
 
-**Frontend**
+### [Thread](https://github.com/ananya-web26/thread) · [live](https://thread-ten-vert.vercel.app)
 
-<div align="center">
+A notes and knowledge app for capturing ideas and linking them together.
 
-![frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind&perline=6)
+- React + TypeScript frontend, Node/Express REST API, MongoDB with Mongoose
+- JWT authentication with bcrypt password hashing
+- Deployed on Vercel (frontend), Render (API) and MongoDB Atlas
 
-</div>
+### [LocalMind](https://github.com/ananya-web26/genai-engineering-lab)
 
-**Backend & Database**
+A document assistant that answers questions about PDFs and cites the passages it used. Everything runs locally, with no external API.
 
-<div align="center">
-
-![backend](https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3)
-
-</div>
-
-**Programming languages**
-
-<div align="center">
-
-![languages](https://skillicons.dev/icons?i=js,ts,python,c,java&perline=5)
-
-</div>
-
-**Developer tools**
-
-<div align="center">
-
-![tools](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=5)
-
-</div>
+- Retrieval-augmented generation: PDF text is chunked, embedded with `nomic-embed-text` and stored in ChromaDB
+- FastAPI backend, Llama 3.2 served through Ollama, React + TypeScript UI
+- Part of my [GenAI Engineering Lab](https://github.com/ananya-web26/genai-engineering-lab), where I keep my LLM experiments
 
 ---
 
-## `02` · what I work with
+## Skills
 
-```js
-const ananya = {
-  focus: "Full-Stack Development",
-
-  frontend: [
-    "React",
-    "TypeScript",
-    "JavaScript",
-    "Tailwind CSS"
-  ],
-
-  backend: [
-    "Node.js",
-    "Express.js",
-    "REST APIs"
-  ],
-
-  database: [
-    "MongoDB",
-    "Mongoose"
-  ],
-
-  concepts: [
-    "Authentication & Authorization",
-    "CRUD Operations",
-    "API Design",
-    "Database Modeling"
-  ],
-
-  languages: [
-    "Java",
-    "Python",
-    "C"
-  ],
-
-  mindset: "Build it. Understand it. Make it better."
-};
-```
+| | |
+|---|---|
+| **Frontend** | React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, Express, REST APIs, JWT auth, FastAPI |
+| **Databases** | MongoDB, Mongoose, ChromaDB (vector) |
+| **AI / ML** | RAG, embeddings, Ollama, prompt engineering, NumPy, Pandas |
+| **Languages** | JavaScript, TypeScript, Python, Java, C |
+| **Tools** | Git, GitHub, VS Code, Postman, Vercel |
 
 ---
 
-## `03` · featured project
+## Currently
 
-### [Thread 🧵](https://github.com/ananya-web26/thread)
-
-**A personal knowledge garden. Capture ideas, organize thoughts, and connect the dots between everything you discover.**
-
-🔗 **Live app: [thread-ten-vert.vercel.app](https://thread-ten-vert.vercel.app)** · [Source code](https://github.com/ananya-web26/thread)
-
-My full-stack project built to explore how a complete web application works, from the user interface to backend APIs and database operations.
-
-| Layer          | Technology                |
-| -------------- | ------------------------- |
-| Frontend       | React + TypeScript + Vite |
-| Styling        | Tailwind CSS              |
-| Backend        | Node.js + Express.js      |
-| API            | REST                      |
-| Database       | MongoDB + Mongoose        |
-| Authentication | JWT + bcrypt              |
-| Deployment     | Vercel + Render + MongoDB Atlas |
+- Building out LocalMind: multiple documents, chat history, better retrieval
+- Learning Docker and CI/CD
+- Working through data structures and algorithms
 
 ---
 
-## `04` · currently exploring
+## Contact
 
-```text
-Docker           [░░░░░░░░░░░░░░░░░░░░]  Next up
-CI/CD            [░░░░░░░░░░░░░░░░░░░░]  Next up
-System Design    [░░░░░░░░░░░░░░░░░░░░]  Exploring
-Software Testing [░░░░░░░░░░░░░░░░░░░░]  Exploring
-```
-
-Beyond web development, I'm also exploring Python, data analysis and Machine Learning to understand different areas of software and computing.
-
----
-
-## `05` · learning journey
-
-```bash
-$ git log --oneline
-
- ▸ deploy Thread · Vercel + Render + Atlas
- ▸ build Thread · full-stack application
- ▸ learn React + TypeScript
- ▸ explore Node.js, Express & MongoDB
- ▸ build REST APIs and CRUD applications
- ▸ explore Python, NumPy & Pandas
- ▸ build a customer churn prediction model
- ▸ start with HTML, CSS & JavaScript
-```
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:0d1117&height=90&section=footer" width="100%"/>
-
-`// less tutorial-hopping. more building.`
-
-**Always learning. Always building.**
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:your-email@example.com)
