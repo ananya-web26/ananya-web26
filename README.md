@@ -1,32 +1,18 @@
-# Hi, I'm Ananya 👋
+<p align="center">
+  <img src="./welcome.svg" width="100%" alt="Hey, I'm Ananya!">
+</p>
 
-Computer Science student. I build full-stack web applications and have recently started building applications on top of language models.
+Computer Science student, currently looking for software engineering internships.
 
-Currently looking for software engineering internships.
+## 🚀 Things I've built
 
----
+| Project | What it is | Built with |
+|---|---|---|
+| 🧵 **[Thread](https://github.com/ananya-web26/thread)** · [live](https://thread-ten-vert.vercel.app) | Notes and knowledge app for capturing and linking ideas, with JWT login | React, TypeScript, Express, MongoDB |
+| 🧠 **[LocalMind](https://github.com/ananya-web26/genai-engineering-lab)** | Answers questions about PDFs with cited passages, fully local | FastAPI, ChromaDB, Ollama, React |
+| ✋ **Hand Gesture Control** | Experiment in controlling a Mac with hand gestures (in progress) | Python, MediaPipe, PyAutoGUI |
 
-## Projects
-
-### [Thread](https://github.com/ananya-web26/thread) · [live](https://thread-ten-vert.vercel.app)
-
-A notes and knowledge app for capturing ideas and linking them together.
-
-- React + TypeScript frontend, Node/Express REST API, MongoDB with Mongoose
-- JWT authentication with bcrypt password hashing
-- Deployed on Vercel (frontend), Render (API) and MongoDB Atlas
-
-### [LocalMind](https://github.com/ananya-web26/genai-engineering-lab)
-
-A document assistant that answers questions about PDFs and cites the passages it used. Everything runs locally, with no external API.
-
-- Retrieval-augmented generation: PDF text is chunked, embedded with `nomic-embed-text` and stored in ChromaDB
-- FastAPI backend, Llama 3.2 served through Ollama, React + TypeScript UI
-- Part of my [GenAI Engineering Lab](https://github.com/ananya-web26/genai-engineering-lab), where I keep my LLM experiments
-
----
-
-## Skills
+## 🛠️ Skills
 
 | | |
 |---|---|
@@ -37,15 +23,12 @@ A document assistant that answers questions about PDFs and cites the passages it
 | **Languages** | JavaScript, TypeScript, Python, Java, C |
 | **Tools** | Git, GitHub, VS Code, Postman, Vercel |
 
----
-
-## Currently
-
+## 🌱 Currently
+- Exploring computer vision with Python and MediaPipe, starting with hand gesture control
 - Building out LocalMind: multiple documents, chat history, better retrieval
 - Learning Docker and CI/CD
 - Working through data structures and algorithms
 
----
+## 📫 Say hi
 
-## Contact
 [LinkedIn](https://www.linkedin.com/in/ananya-j-0605ba386/) · [ananyamj18@gmail.com](mailto:ananyamj18@gmail.com)
